@@ -25,4 +25,4 @@ models/*.task
 
 # Environment variables
 .env
-.env.*
+.env.*.DS_Store
