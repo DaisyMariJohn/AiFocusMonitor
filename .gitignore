@@ -25,4 +25,7 @@ models/*.task
 
 # Environment variables
 .env
-.env.*.DS_Store
+.env.*
+
+# macOS metadata
+.DS_Store
